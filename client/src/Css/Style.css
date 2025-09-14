@@ -1,0 +1,409 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    /* display: flex; */
+    flex-direction: column;
+    align-items: center;
+    background-color: #f5f5f5;
+}
+
+/* Containers */
+#firstdiv, #firstdiv1 {
+    width: 100%;
+    height:355px ;
+    padding: 20px;
+    background-color: #dfecec;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Forms */
+#formss1, #formss, #formsss {
+    width: 95%;
+    max-width: 600px;
+}
+#optionss{
+    width: 95%;
+    max-width: 600px;
+    height: 58px;
+}
+
+/* Second Div */
+#seconddiv {
+    border: 1px solid black;
+    width: 90%;
+    max-width: 400px;
+    margin: 15px auto;
+    border-radius: 25px;
+    background-color: #568f8f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#modelss {
+    width: 90%;
+    max-width: 350px;
+    background-color: #dfecec;
+    border-radius: 25px;
+    padding: 15px;
+}
+
+/* Buttons */
+#usercreate{
+    height: 40px;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: #95b0ea;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    
+}
+#usercreate1
+{
+    height: 40px;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: #95b0ea;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+button , #usercreat {
+    height: 40px;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: #95b0ea;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+button:hover, #usercreate:hover, #usercreate1:hover {
+    background-color: beige;
+    color: rgb(169, 111, 111);
+}
+
+/* Assign Task Button */
+#AssignTask {
+    border: 2px solid black;
+    width: 120px;
+    height: 35px;
+    border-radius: 10px;
+    background-color: rgb(192, 252, 192);
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+    overflow-y: scroll;
+    overflow-x: scroll;
+}
+#assigntasktable{
+    overflow-x: scroll;
+    overflow-y: scroll;
+    margin-bottom: 15px;
+    width: 100%;
+    height: 380px;
+    /* border: 2px solid black; */
+}
+#AssignTask:hover {
+    background-color: black;
+    color: white;
+}
+
+/* User Sections */
+#usercreatemain, #usercreatesecond, #usersection3 {
+    width: 95%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#usercreatesecond {
+    background-color: #b4c4e7;
+    border: 2px solid black;
+}
+
+/* Scrollable Sections */
+#formstatus, #outlett {
+    height: 400px;
+    overflow-y: auto;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+/* Images */
+#img1, #img2 {
+    border: 2px solid black;
+    height: 120px;
+    width: 230px;
+    border-radius: 22px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 10px auto;
+}
+
+#img1 {
+    background-image: url('../Images/Coding.avif');
+}
+
+#bgpic1 {
+    border: 2px solid black;
+    border-radius: 15px;
+    background-image: url("../Images/coding1.jpeg");
+    width: 90%;
+    max-width: 430px;
+    margin-bottom: 15px;
+}
+
+/* Form Alignment */
+#formsss111 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+#formsss11 {
+    width: 90%;
+    height: 58px;
+    margin-bottom: 3.5px;
+}
+
+#form121 {
+    height: 40px;
+}
+
+#descript {
+    height: 125px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    #firstdiv, #firstdiv1 {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    #seconddiv, #modelss, #usercreatemain, #usercreatesecond, #usersection3 {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #img1, #img2 {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    #AssignTask {
+        width: 100px;
+        height: 30px;
+        font-size: 14px;
+
+    }
+    #usercreatemain{
+        /* border: 2px solid black; */
+        width: 100%;
+        height: 430px;
+        
+    }
+    #usercreatesecond{
+        width: 100%;
+    }
+    #formsss11 {
+        height: 50px;
+    }
+    #usercreate{
+       margin-left:15px;
+       margin-bottom: 5px;
+    }
+    #usercreate1{
+        margin-left:15px;
+        margin-bottom: 5px;
+     }
+    #usercreate, #usercreat, #usercreate1 {
+        width: 80%;
+        max-width: 200px;
+    }
+    #datashow{
+        margin-top: 33px;
+    }
+    #formsss11{
+        height: 58px;
+        width: 95%;
+    }
+    #btn{
+        margin-top: 5px;
+    }
+    #firstdiv1{
+        background-color: white;
+    }
+    #formstatus{
+        /* border: 2px solid black; */
+        margin-bottom: 15px;
+        margin-top: -10px;
+    }
+    #usersection1{
+        /* border: 2px solid black; */
+        margin-top: 45px;
+        height: 300px;
+    }
+    #usersection2{
+        /* border: 2px solid black; */
+    }
+    #usersection3{
+        border: 2px solid black;
+        background-color: aliceblue;
+        height: 300px;
+    }
+    #usersection4{
+        /* border: 2px solid black; */
+        margin-top: 35px;
+    }
+}
+@media  (max-width:325px){
+    #firstdiv, #firstdiv1 {
+        padding: 10px;
+    }
+
+    #AssignTask {
+        width: 80px;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    #formsss111 {
+        flex-direction: column;
+    }
+    #usercreatemain{
+        /* border: 2px solid black; */
+        width: 100%;
+        height: 430px;
+    }
+    #usercreate{
+        margin-left: 25px;
+    }
+    #usercreate1{
+        margin-left: 25px;
+    }
+    
+}
+@media (max-width: 376px){
+    #seconddiv, #firstdiv1 {
+        /* padding: 10px; */
+        /* margin-top: -75px; */
+    }
+
+    #AssignTask {
+        width: 80px;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    #formsss111 {
+        flex-direction: column;
+    }
+    #usercreatemain{
+        /* border: 2px solid black; */
+        width: 100%;
+        height: 430px;
+    }
+    #usercreate{
+        margin-left: 55px;
+    }
+    #usercreate1{
+        margin-left: 55px;
+    }
+    #assigntasktable{
+        margin-top: -45px;
+    }
+    #model121{
+        width: 270px;
+    }
+    #usersection1{
+        /* border: 2px solid black; */
+        height: 500px;
+        border-radius: 15px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+        
+    }
+    #usersection2{
+        /* border: 2px solid black; */
+        height: 500px;
+        border-radius: 15px;
+        margin-top: 5px;
+    }
+    #usersection3{
+        height: 500px;
+        
+    }
+    #usercreat{
+        margin-left: 45px;
+    }
+    #bgpic1{
+        margin-left: 15px;
+    }
+    #imgpic{
+        margin-right:75px;
+    }
+ 
+}
+@media (max-width: 480px) {
+    #firstdiv, #firstdiv1 {
+        padding: 10px;
+    }
+
+    #AssignTask {
+        width: 80px;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    #formsss111 {
+        flex-direction: column;
+    }
+
+    #usercreate, #usercreat, #usercreate1 {
+        width: 100%;
+        max-width: 180px;
+        font-size: 14px;
+    }
+
+    #img1, #img2 {
+        width: 90%;
+        height: auto;
+    }
+}
